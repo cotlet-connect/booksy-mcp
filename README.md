@@ -135,7 +135,7 @@ As an API endpoint: Yes. Save the open-slots check as an endpoint in Cotlet and 
 
 #### How do I stop clients booking awkward gaps in my Booksy calendar?
 
-Partly. Booksy's help centre only covers preparing your calendar to avoid double bookings and gaps. With Cotlet, your agent reads the calendar, lists the short gaps that cannot fit a service and proposes which appointments to move. Nothing changes until you say yes.
+Partly. Booksy's help centre only covers avoiding double bookings and gaps. With Cotlet, your agent finds short gaps that cannot fit a service and adjusts your time slots. Moving a booked client needs their agreement, so that stays with you. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Find gaps in next week's Booksy calendar too short for any of my services and propose which appointments to move to close them."
 
@@ -147,7 +147,7 @@ Ask your agent: "Move Jay R.'s Thursday appointment in Booksy to the next free s
 
 #### Can an AI agent answer client messages and book appointments for me in Booksy?
 
-Partly. Booksy's AI Receptionist for phone calls is in early access, and its ChatGPT plugin is for clients. With Cotlet, your agent checks open slots in your own Booksy calendar and books a client, and drafts the reply. Nothing changes until you say yes.
+Yes. Booksy's AI Receptionist for calls is in early access. With Cotlet, an automation checks new client messages every 15 minutes in the cloud, replies with open slots from your Booksy calendar and books the client. Nothing is sent or booked until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "A client asks for a skin fade on Saturday morning. Find a free slot with Marco in Booksy, book it and draft my reply. Wait for my OK."
 
@@ -155,7 +155,7 @@ As an API endpoint: Yes. Save the open-slots check as an endpoint in Cotlet and 
 
 #### How do I sync my Booksy calendar two ways with Google Calendar so I never get double booked?
 
-Partly. Booksy's help centre documents importing an external calendar, and shows no two-way sync. With Cotlet, your agent copies your Booksy appointments into Google Calendar and lists clashes with your other events, signed in in the same Cloud Browser. Nothing is added until you say yes.
+Yes. Booksy documents importing an external calendar, not two-way sync. With Cotlet, an automation runs every 15 minutes in the cloud, copies Booksy appointments into Google Calendar and your other events into Booksy as blocked time. Nothing is added until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Add next week's Booksy appointments to my Google Calendar and list any clash with events already there."
 
@@ -173,7 +173,7 @@ As an API endpoint: Yes. Save the lapsed-client list as an endpoint in Cotlet an
 
 #### How do I get my Booksy clients a confirmation message on WhatsApp every morning without typing each one?
 
-Partly. Booksy sends its own reminders 24 hours before by text, and has a WhatsApp shortcut on the client card for one chat at a time. With Cotlet, your agent lists the day's appointments with client phones and drafts each message. Cotlet does not send WhatsApp itself, and nothing goes out until you say yes.
+Yes. Booksy sends its own text reminders and has a WhatsApp shortcut for one chat at a time. With Cotlet, an automation reads the day's appointments every morning in the cloud and sends each client a confirmation in WhatsApp Web. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List tomorrow's Booksy appointments with client name, phone and time, and write a confirmation message for each that I can send on WhatsApp."
 
@@ -181,7 +181,7 @@ As an API endpoint: Yes. Save tomorrow's appointment list as an endpoint in Cotl
 
 #### How do I send a Google review request automatically after every Booksy checkout?
 
-Partly. Booksy's help centre shows no automatic Google review request. With Cotlet, your agent lists the clients checked out today and drafts a review request with your Google link for each. Cotlet does not send texts itself, and nothing goes out until you say yes.
+Partly. Booksy has no automatic Google review request. With Cotlet, an automation lists the clients checked out each evening in the cloud and emails each one your Google link. Texts go from a phone, so Cotlet does not send those. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List today's checked-out Booksy clients and draft a short Google review request for each, with my review link."
 
@@ -189,7 +189,7 @@ As an API endpoint: Yes. Save today's finished appointments as an endpoint in Co
 
 #### How do I connect Booksy to my own website so clients can book from my page and from my Instagram link?
 
-Partly. Booksy gives you a booking widget code under the Your Website tile and an Instagram Book now button. With Cotlet, your agent opens those screens in your signed-in Booksy account, reads the code and link and lists the steps to paste them. Nothing changes until you say yes.
+Yes. Booksy gives you a booking widget code and an Instagram Book now button. With Cotlet, your agent reads the code and link in your signed-in Booksy and pastes them into your website editor and Instagram profile. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Open the Your Website tile in my Booksy account and give me the widget code and the Instagram booking link with the steps to add them."
 
@@ -205,7 +205,7 @@ As an API endpoint: Yes. Save the no-show count as an endpoint in Cotlet and cal
 
 #### How do I automate no-show fees and deposits in Booksy and what do I do when the charge fails?
 
-Partly. Booksy has No-Show Protection under Payments & Checkout, with Deposits or Cancellation Fees and an auto-charge option. With Cotlet, your agent checks the settings and lists failed charges and the clients behind them. Cotlet does not charge or pay, and nothing changes until you say yes.
+Partly. Booksy has No-Show Protection with Deposits or Cancellation Fees and auto-charge. With Cotlet, your agent sets those options and lists failed charges and their clients every morning. Cotlet does not charge or pay, so retries stay with you. Nothing is changed until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Open No-Show Protection in my Booksy settings, tell me what is switched on and list clients whose last fee or deposit did not go through."
 
@@ -253,7 +253,7 @@ As an API endpoint: Yes. Save the client read as an endpoint in Cotlet and call 
 
 #### How do I import my clients from another platform (CSV or Excel) into Booksy?
 
-Partly. Booksy lets you import multiple clients from an Excel file using its template. With Cotlet, your agent can also add clients one by one from your sheet and skip those already in Booksy. Nothing is created until you say yes.
+Yes. Booksy lets you import multiple clients from an Excel file using its template. With Cotlet, your agent can also add clients one by one from your sheet and skip those already in Booksy, so no template is needed. Nothing is added until you say yes. After that it does it all.
 
 Ask your agent: "Add the clients in this CSV to Booksy with name, phone and email, and skip anyone already there. Show me the first five first."
 
